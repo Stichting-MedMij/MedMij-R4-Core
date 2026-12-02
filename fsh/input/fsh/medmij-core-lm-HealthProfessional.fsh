@@ -169,10 +169,10 @@ Title: "zib ContactInformation-v1.2(2020EN)"
     * EmailAddress -> "NL-CM:20.6.7" "EmailAddress"
     * EmailAddressType -> "NL-CM:20.6.8" "EmailAddressType"
 
-Mapping: MedMijCoreLmHealthProfessionalMedMijCore-130
+Mapping: MedMijCoreLmHealthProfessionalMedMijCore-140
 Source: MedMijCoreLmHealthProfessional
-Id: medmij-core-dataset-130-20261005
-Title: "Dataset MedMij R4 Core 1.3.0 20261005"
+Id: medmij-core-dataset-140-2026xxyy
+Title: "Dataset MedMij R4 Core 1.4.0 2026xxyy"
 * . -> "medmij-core-dataelement-6" "HealthProfessional"
 * HealthProfessionalIdentificationNumber -> "medmij-core-dataelement-7" "HealthProfessionalIdentificationNumber"
 * NameInformation -> "medmij-core-dataelement-8" "NameInformation"

@@ -77,10 +77,10 @@ Title: "EHDS DataSet v1.0.0"
 * Patient -> "EHDSDataSet.header.subject" "subject"
 * HealthcareProvider -> "EHDSDataSet.header.authorEHDSOrganisation" "authorEHDSOrganisation"
 
-Mapping: MedMijCoreLmBaseMedMijCore-130
+Mapping: MedMijCoreLmBaseMedMijCore-140
 Source: MedMijCoreLmBase
-Id: medmij-core-dataset-130-20261005
-Title: "Dataset MedMij R4 Core 1.3.0 20261005"
+Id: medmij-core-dataset-140-2026xxyy
+Title: "Dataset MedMij R4 Core 1.4.0 2026xxyy"
 * . -> "medmij-core-dataelement-114" "Base"
 * IdentificationNumber -> "medmij-core-dataelement-115" "IdentificationNumber"
 * Patient -> "medmij-core-dataelement-116" "Patient"
