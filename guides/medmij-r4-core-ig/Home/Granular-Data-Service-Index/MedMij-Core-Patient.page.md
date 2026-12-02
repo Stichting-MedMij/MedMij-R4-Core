@@ -7,11 +7,11 @@ topic: Patient
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000101 |
+| **Id** | 85 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Patient (zib2020/R4) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Patient (zib2020/R4) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-PTR-zib2020/R4-rc.3 (PHR) <br/> MMC-PTB-zib2020/R4-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-PTR-zib2020/R4-1.0.0 (PHR) <br/> MMC-PTB-zib2020/R4-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
