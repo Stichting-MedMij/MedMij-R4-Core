@@ -24,6 +24,19 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-lm-ASAScore}}
 
+### Specific display guidance
+
+The following table lists patient-friendly terms (in Dutch) that can be used for displaying the value of the ASAScoreValue concept (medmij-core-dataelement-3).
+
+| Code | Display | Patient-friendly term |
+| --- | --- | --- |
+| 413495001 | ASA-score 1 | Gezond |
+| 413496000 | ASA-score 2 | Lichte ziekte, zonder beperkingen in het dagelijks leven |
+| 413497009 | ASA-score 3 | Ernstige ziekte, met beperkingen in het dagelijks leven |
+| 413498004 | ASA-score 4 | Ernstige ziekte die het dagelijks leven sterk beperkt en steeds levensbedreigend is |
+| 413499007 | ASA-score 5 | Stervend, overlijden binnen 24 uur zonder operatie |
+| 413500003 | ASA-score 6 | Hersendood, organen worden gedoneerd |
+
 ## Technical specification
 | | |
 | --- | --- |
