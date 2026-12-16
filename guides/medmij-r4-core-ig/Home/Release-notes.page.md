@@ -4,6 +4,7 @@
 
 | Component                   | Description  | Ticket    |
 | --------------------------- | ------------ | --------- |
+| Granular exchange           | A disclaimer with respect to the `.meta.tag` implementation and the corresponding review by the HL7 FHIR-NL Validatieteam has been added. | [MC-33](https://medmij.atlassian.net/browse/MC-33) |
 | Granular data service index | The following granular data services have been updated: <br/> <ul> <li> Retrieve MedMij Core - ASA score, version 1.0.0 <ul> <li> The data service id has been updated to 83. <li> Specific display guidance with respect to the ASAScoreValue concept (medmij-core-dataelement-3) has been added. </ul> <li> Retrieve MedMij Core - Encounter (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 84. </ul> <li> Retrieve MedMij Core - Patient (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 85. </ul> <li> Retrieve MedMij Core - Payer (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 86. </ul> <li> Retrieve MedMij Core - Treatment objective (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 87. </ul> | [MC-25](https://medmij.atlassian.net/browse/MC-25) |
 
 ## 1.3.0
