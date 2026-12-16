@@ -55,3 +55,6 @@ Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: B
 | medmij-core-dataelement-116 | Patient | `.subject` |
 | medmij-core-dataelement-117 | HealthcareProvider | `.serviceProvider` |
 | medmij-core-dataelement-123 | CareType | `.meta.tag` |
+
+#### ContactType
+The zib Encounter contains the ContactType concept (NL-CM:15.1.2), for which the NullFlavor _OTH_ is a possible value. Usually, zib concepts of data type CD are mapped on FHIR elements of data type CodeableConcept, in which case the more specific description corresponding to the _OTH_ code can be exchanged via `.text`. However, the ContactType concept is mapped on `Encounter.class`, which has data type Coding. Therefore, it is expected that the specific ContactType descriptions corresponding to the _OTH_ code are exchanged via `Encounter.type(.text)`.

@@ -24,8 +24,7 @@ The Logical Model is included below.
 
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-lm-ASAScore}}
 
-### Specific display guidance
-
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
 The following table lists patient-friendly terms (in Dutch) that can be used for displaying the value of the ASAScoreValue concept (medmij-core-dataelement-3).
 
 | Code | Display | Patient-friendly term |
