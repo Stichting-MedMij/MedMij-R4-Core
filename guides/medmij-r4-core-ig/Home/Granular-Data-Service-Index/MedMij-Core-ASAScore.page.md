@@ -40,7 +40,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used for
 ## Technical specification
 | | |
 | --- | --- |
-| **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore</text>, anchor: MedMijCoreASAScore}} |
+| **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text:http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore, anchor: MedMijCoreASAScore}} |
 | **FHIR package** | [medmij.fhir.nl.r4.core](https://simplifier.net/packages/medmij.fhir.nl.r4.core) version 1.4.0 or compatible |
 | **FHIR version** | R4 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|413347006` |
