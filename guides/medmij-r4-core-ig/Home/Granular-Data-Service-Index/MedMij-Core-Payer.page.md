@@ -30,6 +30,8 @@ The functional model can be found on [ART-DECOR](https://decor.nictiz.nl/pub/zib
 
 The corresponding mappings to FHIR of these concepts are provided {{pagelink: Payer, text: below, anchor: BaseLogicalModelConceptsMapping}}.
 
+Note that the StartDateTime (NL-CM:1.1.13) and EndDateTime (NL-CM:1.1.14) concepts are together considered the _medically relevant period_ of the Payer CIM (only in case the CIM represents an InsuranceCompany).
+
 ## Technical specification
 | | |
 | --- | --- |

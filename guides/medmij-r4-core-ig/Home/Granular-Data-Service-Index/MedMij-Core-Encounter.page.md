@@ -31,6 +31,8 @@ The functional model can be found on [ART-DECOR](https://decor.nictiz.nl/pub/zib
 
 The corresponding mappings to FHIR of these concepts are provided {{pagelink: Encounter, text: below, anchor: BaseLogicalModelConceptsMapping}}.
 
+Note that the StartDateTime (NL-CM:15.1.3) and EndDateTime (NL-CM:15.1.4) concepts are together considered the _medically relevant period_ of the Encounter CIM.
+
 ## Technical specification
 | | |
 | --- | --- |
