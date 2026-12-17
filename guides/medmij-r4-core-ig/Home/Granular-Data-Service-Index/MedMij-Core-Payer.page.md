@@ -7,11 +7,11 @@ topic: Payer
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000110 |
+| **Id** | 86 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Payer (zib2020/R4) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Betaler (zib2020/R4) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-PAR-zib2020/R4-rc.3 (PHR) <br/> MMC-PAB-zib2020/R4-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-PAR-zib2020/R4-1.0.0 (PHR) <br/> MMC-PAB-zib2020/R4-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model

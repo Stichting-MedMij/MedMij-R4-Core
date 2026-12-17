@@ -7,11 +7,11 @@ topic: Encounter
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000111 |
+| **Id** | 84 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Encounter (zib2020/R4) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Contact (zib2020/R4) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-ENR-zib2020/R4-rc.3 (PHR) <br/> MMC-ENB-zib2020/R4-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-ENR-zib2020/R4-1.0.0 (PHR) <br/> MMC-ENB-zib2020/R4-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
@@ -55,3 +55,6 @@ Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: B
 | medmij-core-dataelement-116 | Patient | `.subject` |
 | medmij-core-dataelement-117 | HealthcareProvider | `.serviceProvider` |
 | medmij-core-dataelement-123 | CareType | `.meta.tag` |
+
+#### ContactType
+The zib Encounter contains the ContactType concept (NL-CM:15.1.2), for which the NullFlavor _OTH_ is a possible value. Usually, zib concepts of data type CD are mapped on FHIR elements of data type CodeableConcept, in which case the more specific description corresponding to the _OTH_ code can be exchanged via `.text`. However, the ContactType concept is mapped on `Encounter.class`, which has data type Coding. Therefore, it is expected that the specific ContactType descriptions corresponding to the _OTH_ code are exchanged via `Encounter.type(.text)`.
