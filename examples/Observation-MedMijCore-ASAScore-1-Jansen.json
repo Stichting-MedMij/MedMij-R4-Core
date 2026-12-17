@@ -1,0 +1,63 @@
+{
+  "resourceType": "Observation",
+  "id": "MedMijCore-ASAScore-1-Jansen",
+  "meta": {
+    "tag": [
+      {
+        "code": "1200",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsen"
+      }
+    ],
+    "profile": [
+      "http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore"
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "code": "413347006",
+        "system": "http://snomed.info/sct",
+        "display": "bevinding betreffende lichamelijke toestand volgens classificatie van American Society of Anesthesiologists"
+      }
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Observatie: ASA-score<br/>Patiënt: Anita Jansen-van Dijk<br/>Datum/Tijd: 2022-02-11 10:43<br/>Score: ASA-score 2<br/>Uitgevoerd door: D. de Ruiter, Tandarts</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "96da11cb-5072-4365-9ff2-9133ab95904e"
+    }
+  ],
+  "status": "final",
+  "subject": {
+    "reference": "Patient/MedMijCore-Patient-Jansen",
+    "display": "Anita Jansen-van Dijk",
+    "type": "Patient"
+  },
+  "effectiveDateTime": "2022-02-11T10:43:00+01:00",
+  "performer": [
+    {
+      "reference": "PractitionerRole/MedMijCore-PractitionerRole-De-Ruiter",
+      "display": "D. de Ruiter, Tandarts",
+      "type": "PractitionerRole"
+    }
+  ],
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "code": "413496000",
+        "system": "http://snomed.info/sct",
+        "display": "ASA-score 2"
+      }
+    ]
+  },
+  "note": [
+    {
+      "text": "Allergisch voor hooikoorts, rookt 12 sigaretten per dag, gebruikt medicatie Cetirizine"
+    }
+  ]
+}

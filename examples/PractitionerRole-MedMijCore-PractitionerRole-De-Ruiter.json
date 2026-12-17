@@ -1,0 +1,47 @@
+{
+  "resourceType": "PractitionerRole",
+  "id": "MedMijCore-PractitionerRole-De-Ruiter",
+  "meta": {
+    "tag": [
+      {
+        "code": "1200",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsen"
+      }
+    ],
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole"
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Specialisme: Tandartsen, algemeen practicus<br/>Zorgverlener: Ruiter, de<br/>Organisatie: Mondzorgcentrum Lindenhof</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "2837d249-8b89-45fe-a462-c6f6c617a0db"
+    }
+  ],
+  "practitioner": {
+    "reference": "Practitioner/MedMijCore-Practitioner-De-Ruiter",
+    "display": "D. de Ruiter",
+    "type": "Practitioner"
+  },
+  "organization": {
+    "reference": "Organization/MedMijCore-Organization-Mondzorgcentrum-Lindenhof",
+    "display": "Mondzorgcentrum Lindenhof",
+    "type": "Organization"
+  },
+  "specialty": [
+    {
+      "coding": [
+        {
+          "code": "1200",
+          "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+          "display": "Tandartsen, algemeen practicus"
+        }
+      ]
+    }
+  ]
+}
