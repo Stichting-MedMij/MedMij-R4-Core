@@ -43,7 +43,7 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: En
 
 The FHIR profile is included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter}}
 
 ### Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts
