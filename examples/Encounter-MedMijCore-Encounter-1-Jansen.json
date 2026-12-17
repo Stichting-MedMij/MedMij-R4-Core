@@ -21,7 +21,7 @@
           "valueString": "Second opinion vanwege aanhoudende klachten en afwijkende parodontale screening"
         }
       ],
-      "reference": "Condition/MedMijCore-Problem-Jansen",
+      "reference": "Condition/MedMijCore-Problem-1-Jansen",
       "display": "Cariës rechterkies",
       "type": "Condition"
     }

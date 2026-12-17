@@ -85,7 +85,7 @@ Usage: #example
 * period
   * start = "2023-07-22T09:00:00+02:00"
   * end = "2023-07-22T09:30:00+02:00"
-* reasonReference[problem] = Reference(MedMijCore-Problem-Jansen) "Cariës rechterkies"
+* reasonReference[problem] = Reference(MedMijCore-Problem-1-Jansen) "Cariës rechterkies"
   * type = "Condition"
   * extension[commentContactReason]
     * valueString = "Second opinion vanwege aanhoudende klachten en afwijkende parodontale screening"
@@ -213,7 +213,7 @@ Usage: #example
   * measure = $SCT#80967001 "gaatje in je tand of kies"
   * detailCodeableConcept = $SCT#17621005 "normaal"
   * dueDate = "2022-04-11"
-* addresses = Reference(MedMijCore-Problem-Jansen) "Cariës rechterkies"
+* addresses = Reference(MedMijCore-Problem-1-Jansen) "Cariës rechterkies"
   * type = "Condition"
 * note
   * text = "Caviteiten in de rechterkies restaureren met composiet."
@@ -256,12 +256,97 @@ Usage: #example
   * measure = $SCT#288919008 "kan kauwen"
   * detailCodeableConcept = $SCT#162019007 "geen probleem met kauwen"
   * dueDate = "2022-04-11"
-* addresses = Reference(MedMijCore-Problem-Jansen) "Cariës rechterkies"
+* addresses = Reference(MedMijCore-Problem-1-Jansen) "Cariës rechterkies"
   * type = "Condition"
 * note
   * text = "Na restauratie van de cariës in de rechterkies moet kauwen weer klachtenvrij zijn."
 
-Instance: MedMijCore-Problem-Jansen
+Instance: MedMijCore-TreatmentObjective-4-Jansen
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Behandeldoel: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Actief<br/>Prioriteit: Hoog<br/>Probleem: Malocclusie met scheefstand van de snijtand linksboven<br/>Toelichting: Na extractie snijtand linksboven en orthodontische behandeling met vaste beugel moet het kauwen weer klachtenvrij zijn.</div>"
+* identifier
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "9fe343ae-b170-4a5f-9491-9fb9eaebca23"
+* lifecycleStatus = #active
+* priority = $GoalPriority#high-priority "High Priority"
+* description
+  * text = "Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen"
+* subject = Reference(MedMijCore-Patient-Jansen) "Anita Jansen-van Dijk"
+  * type = "Patient"
+* target
+  * measure = $SCT#288919008 "kan kauwen"
+  * detailCodeableConcept = $SCT#162019007 "geen probleem met kauwen"
+  * dueDate = "2025-08-01"
+* addresses = Reference(MedMijCore-Problem-2-Jansen) "Malocclusie met scheefstand van de snijtand linksboven"
+  * type = "Condition"
+* note
+  * text = "Na extractie snijtand linksboven en orthodontische behandeling met vaste beugel moet het kauwen weer klachtenvrij zijn."
+
+Instance: MedMijCore-MedicalDevice-Jansen
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Medisch hulpmiddel: Vaste multibracket-beugel bovenboog<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Actief<br/>Begindatum: 2024-02-01<br/>Einddatum: 2025-08-01<br/>Anatomische locatie: Bovenste tandboog<br/>Indicatie: Malocclusie met scheefstand van de snijtand linksboven<br/>Zorgverlener: B. Dijkstra, Orthodontist<br/>Locatie: Orthodontiepraktijk Dijkstra</div>"
+* extension[healthProfessional]
+  * valueReference = Reference(MedMijCore-PractitionerRole-Dijkstra) "B. Dijkstra, Orthodontist"
+    * type = "PractitionerRole"
+* extension[location]
+  * valueReference = Reference(MedMijCore-Location-Orthodontiepraktijk-Dijkstra) "Orthodontiepraktijk Dijkstra"
+    * type = "Location"
+* extension[treatmentObjective]
+  * valueReference = Reference(MedMijCore-TreatmentObjective-4-Jansen) "Behandeldoel: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen"
+    * type = "Goal"
+* identifier
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "5912d4cf-3d7e-4d8c-8b01-b787c42c98db"
+* status = #active
+* subject = Reference(MedMijCore-Patient-Jansen) "Anita Jansen-van Dijk"
+  * type = "Patient"
+* timingPeriod
+  * start = "2024-02-01"
+  * end = "2025-08-01"
+* device = Reference(MedMijCore-MedicalDevice-Product-Jansen) "Vaste multibracket-beugel bovenboog"
+  * type = "Device"
+* reasonReference[indication] = Reference(MedMijCore-Problem-2-Jansen) "Malocclusie met scheefstand van de snijtand linksboven"
+  * type = "Condition"
+* bodySite = $SCT#39481002 "bovenste tandboog"
+* note
+  * text = "Vaste multibracket-beugel in de bovenboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken."
+
+Instance: MedMijCore-MedicalDevice-Product-Jansen
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Product: Vaste multibracket-beugel bovenboog<br/>Patiënt: Anita Jansen-van Dijk<br/>Producttype: Orthodontische apparatuur<br/>ProductID: (01)08712345678906(11)240115(17)290115(10)ORTHO24A(21)BVDS0001</div>"
+* identifier[gs1ProductID]
+  * system = $GS1GTIN
+  * value = "08712345678906"
+* udiCarrier[gs1UdiCarrier]
+  * deviceIdentifier = "08712345678906"
+  * issuer = $GS1GTIN
+  * carrierHRF = "(01)08712345678906(11)240115(17)290115(10)ORTHO24A(21)BVDS0001"
+* manufactureDate = "2024-01-15"
+* expirationDate = "2029-01-15"
+* lotNumber = "ORTHO24A"
+* serialNumber = "BVDS0001"
+* type = $SCT#25742001 "orthodontische apparatuur"
+* patient = Reference(MedMijCore-Patient-Jansen) "Anita Jansen-van Dijk"
+  * type = "Patient"
+* note
+  * text = "Vaste multibracket-beugel voor de bovenboog"
+
+Instance: MedMijCore-Problem-1-Jansen
 InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-Problem
 Usage: #example
 * meta
@@ -291,6 +376,35 @@ Usage: #example
   * type = "PractitionerRole"
 * note
   * text = "Caviteiten in de rechterkies op röntgenfoto; restauratieve behandeling gepland."
+
+Instance: MedMijCore-Problem-2-Jansen
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-Problem
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Probleem: Malocclusie met scheefstand van de snijtand linksboven<br/>Patiënt: Anita Jansen-van Dijk<br/>Begindatum: 2023-11-15<br/>Klinische status: Actief<br/>Verificatiestatus: Bevestigd<br/>Vastgesteld door: B. Dijkstra, Orthodontist</div>"
+* identifier
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "bc1d99b2-ec22-4ba7-a111-49741b584f03"
+* clinicalStatus = $ConditionClinicalStatusCodes#active "Active"
+* verificationStatus
+  * coding = $ConditionVerificationStatus#confirmed "Confirmed"
+  * coding[verificationStatusCodelist] = $SCT#410605003 "aanwezigheid bevestigd"
+* category[problemType] = $SCT#282291009 "interpretatie van diagnose"
+* code
+  * coding = $SCT#47944004 "malocclusie van tanden en/of kiezen"
+  * text = "Malocclusie met scheefstand van de snijtand linksboven"
+* bodySite = $SCT#39481002 "bovenste tandboog"
+* subject = Reference(MedMijCore-Patient-Jansen) "Anita Jansen-van Dijk"
+  * type = "Patient"
+* onsetDateTime = "2023-11-15"
+* recordedDate = "2024-01-01T10:43:00+01:00"
+* asserter = Reference(MedMijCore-PractitionerRole-Dijkstra) "B. Dijkstra, Orthodontist"
+  * type = "PractitionerRole"
+* note
+  * text = "Malocclusie met scheefstand van de snijtand linksboven; orthodontische behandeling met vaste beugel gepland na paro-stabilisatie en extractie."
 
 Instance: MedMijCore-Patient-Jansen
 InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient
@@ -510,4 +624,133 @@ Usage: #example
     * extension[countryCode]
       * valueCodeableConcept = $ISO3166#NL "Netherlands"
 * managingOrganization = Reference(MedMijCore-Organization-Mondzorgcentrum-Lindenhof) "Mondzorgcentrum Lindenhof"
+  * type = "Organization"
+
+Instance: MedMijCore-PractitionerRole-Dijkstra
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Specialisme: Tandartsspecialisten dentomaxillaire orthopaedie<br/>Zorgverlener: Dijkstra<br/>Organisatie: Orthodontiepraktijk Dijkstra</div>"
+* identifier
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "39f7b813-6618-4a2a-aa74-adfc2af9ac69"
+* practitioner = Reference(MedMijCore-Practitioner-Dijkstra) "B. Dijkstra"
+  * type = "Practitioner"
+* organization = Reference(MedMijCore-Organization-Orthodontiepraktijk-Dijkstra) "Orthodontiepraktijk Dijkstra"
+  * type = "Organization"
+* specialty[specialty] = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+
+Instance: MedMijCore-Practitioner-Dijkstra
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-Practitioner
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Zorgverlener: B. Dijkstra<br/>BIG-nummer: 12000003<br/>Telefoon: +31612345604<br/>E-mail: dijkstra@orthodontiedijkstra.nl<br/>Adres: Stationsstraat 18, 4611 XX Bergen op Zoom, Nederland</div>"
+* identifier[big]
+  * system = "http://fhir.nl/fhir/NamingSystem/big"
+  * value = "12000003"
+* name[nameInformation]
+  * use = #official
+  * text = "B. Dijkstra"
+  * family = "Dijkstra"
+    * extension[lastName]
+      * valueString = "Dijkstra"
+  * given = "B."
+    * extension[givenOrInitial]
+      * valueCode = #IN
+* telecom[telephoneNumbers]
+  * system = #phone
+  * value = "+31612345604"
+  * use = #work
+* telecom[emailAddresses]
+  * system = #email
+  * value = "dijkstra@orthodontiedijkstra.nl"
+  * use = #work
+* address
+  * extension[addressType]
+    * valueCodeableConcept = $AddressUse#WP "work place"
+  * use = #work
+  * line = "Stationsstraat 18"
+    * extension[streetName]
+      * valueString = "Stationsstraat"
+    * extension[houseNumber]
+      * valueString = "18"
+  * city = "Bergen op Zoom"
+  * postalCode = "4611 XX"
+  * country = "Nederland"
+    * extension[countryCode]
+      * valueCodeableConcept = $ISO3166#NL "Netherlands"
+
+Instance: MedMijCore-Organization-Orthodontiepraktijk-Dijkstra
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthcareProvider-Organization
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Organisatie: Orthodontiepraktijk Dijkstra<br/>AGB-code: 13004567<br/>Telefoon: 0164123456<br/>E-mail: info@orthodontiedijkstra.nl<br/>Adres: Stationsstraat 18, 4611 XX Bergen op Zoom</div>"
+* identifier[agb]
+  * system = "http://fhir.nl/fhir/NamingSystem/agb-z"
+  * value = "13004567"
+* type = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* name = "Orthodontiepraktijk Dijkstra"
+* telecom[telephoneNumbers]
+  * system = #phone
+  * value = "0164123456"
+  * use = #work
+* telecom[emailAddresses]
+  * system = #email
+  * value = "info@orthodontiedijkstra.nl"
+  * use = #work
+* address
+  * extension[addressType]
+    * valueCodeableConcept = $AddressUse#WP "work place"
+  * use = #work
+  * line = "Stationsstraat 18"
+    * extension[streetName]
+      * valueString = "Stationsstraat"
+    * extension[houseNumber]
+      * valueString = "18"
+  * city = "Bergen op Zoom"
+  * postalCode = "4611 XX"
+  * country = "Nederland"
+    * extension[countryCode]
+      * valueCodeableConcept = $ISO3166#NL "Netherlands"
+
+Instance: MedMijCore-Location-Orthodontiepraktijk-Dijkstra
+InstanceOf: http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthcareProvider
+Usage: #example
+* meta
+  * tag = $VektisAGB#1300 "Tandartsspecialisten dentomaxillaire orthopaedie"
+* text
+  * status = #generated
+  * div = "<div xmlns='http://www.w3.org/1999/xhtml'>Locatie: Orthodontiepraktijk Dijkstra<br/>Telefoon: 0164123456<br/>Adres: Stationsstraat 18, 4611 XX Bergen op Zoom<br/>Beherende organisatie: Orthodontiepraktijk Dijkstra</div>"
+* identifier
+  * system = "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier"
+  * value = "7daa381e-1572-4ca9-b01b-478075bacc42"
+* name = "Orthodontiepraktijk Dijkstra"
+* telecom[telephoneNumbers]
+  * system = #phone
+  * value = "0164123456"
+  * use = #work
+* address
+  * extension[addressType]
+    * valueCodeableConcept = $AddressUse#WP "work place"
+  * use = #work
+  * line = "Stationsstraat 18"
+    * extension[streetName]
+      * valueString = "Stationsstraat"
+    * extension[houseNumber]
+      * valueString = "18"
+  * city = "Bergen op Zoom"
+  * postalCode = "4611 XX"
+  * country = "Nederland"
+    * extension[countryCode]
+      * valueCodeableConcept = $ISO3166#NL "Netherlands"
+* managingOrganization = Reference(MedMijCore-Organization-Orthodontiepraktijk-Dijkstra) "Orthodontiepraktijk Dijkstra"
   * type = "Organization"
