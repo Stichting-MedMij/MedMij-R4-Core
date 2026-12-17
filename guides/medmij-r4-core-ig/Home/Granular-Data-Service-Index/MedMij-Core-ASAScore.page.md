@@ -48,4 +48,4 @@ The following table lists patient-friendly terms (in Dutch) that can be used for
 
 The FHIR profile is included below.
 
-{{page:resource-view-tree-no-examples, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore}}
+{{page:resource-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore}}

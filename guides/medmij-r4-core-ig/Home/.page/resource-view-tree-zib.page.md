@@ -1,5 +1,5 @@
 ---
-topic: resource-view-tree-no-examples
+topic: resource-view-tree-zib
 ---
 
 <tabs>
@@ -7,12 +7,15 @@ topic: resource-view-tree-no-examples
       {{tree, buttons}}
     </tab>
     <tab title="Mappings">
-      {{page:fql-get-mappings}}
+      {{page:fql-get-mappings-zib}}
     </tab>
     <tab title="Xml">
       {{xml}}
     </tab>
     <tab title="Json">
       {{json}}
+    </tab>
+    <tab title="Examples">
+      {{page:fql-get-examples}}
     </tab>
 </tabs>

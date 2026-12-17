@@ -1,0 +1,47 @@
+{
+  "resourceType": "PractitionerRole",
+  "id": "MedMijCore-PractitionerRole-Dijkstra",
+  "meta": {
+    "tag": [
+      {
+        "code": "1300",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsspecialisten dentomaxillaire orthopaedie"
+      }
+    ],
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthProfessional-PractitionerRole"
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Specialisme: Tandartsspecialisten dentomaxillaire orthopaedie<br/>Zorgverlener: Dijkstra<br/>Organisatie: Orthodontiepraktijk Dijkstra</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "39f7b813-6618-4a2a-aa74-adfc2af9ac69"
+    }
+  ],
+  "practitioner": {
+    "reference": "Practitioner/MedMijCore-Practitioner-Dijkstra",
+    "display": "B. Dijkstra",
+    "type": "Practitioner"
+  },
+  "organization": {
+    "reference": "Organization/MedMijCore-Organization-Orthodontiepraktijk-Dijkstra",
+    "display": "Orthodontiepraktijk Dijkstra",
+    "type": "Organization"
+  },
+  "specialty": [
+    {
+      "coding": [
+        {
+          "code": "1300",
+          "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+          "display": "Tandartsspecialisten dentomaxillaire orthopaedie"
+        }
+      ]
+    }
+  ]
+}
