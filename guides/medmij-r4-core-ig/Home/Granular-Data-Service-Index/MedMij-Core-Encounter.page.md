@@ -38,6 +38,7 @@ Note that the StartDateTime (NL-CM:15.1.3) and EndDateTime (NL-CM:15.1.4) concep
 The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
 | NL-CM:15.1.1 | Encounter | Contact |
 | NL-CM:15.1.2 | ContactType | Type contact |
 | NL-CM:15.1.7 | ContactWith | Contact met <br/> Zorgverlener |

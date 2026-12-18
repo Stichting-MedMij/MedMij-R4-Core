@@ -29,6 +29,7 @@ The Logical Model is included below.
 The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
 | medmij-core-dataelement-1 | ASAScore | Score gezondheid (ASA) |
 | medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
 | medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
@@ -40,6 +41,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
 | medmij-core-dataelement-1 | ASAScore | De ASA-classificatie is het classificatiesysteem van de American Society of Anesthesiologists voor fysieke status (algehele medische toestand). |
 
 The following table lists patient-friendly explanations (in Dutch) that can be used next to the value of the ASAScoreValue concept (medmij-core-dataelement-3).

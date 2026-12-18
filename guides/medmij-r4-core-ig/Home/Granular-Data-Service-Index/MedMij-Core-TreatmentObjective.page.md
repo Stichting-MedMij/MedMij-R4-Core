@@ -39,6 +39,7 @@ Note that the EffectiveDateTime concept (medmij-core-dataelement-119) is conside
 The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
 | NL-CM:13.5.1 | TreatmentObjective | Zorgplan |
 | NL-CM:13.5.5 | DesiredHealthcareResult | Doel behandeling |
 | NL-CM:13.5.3 | DesiredHealthCondition | Doel behandeling |
@@ -53,6 +54,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
 | NL-CM:4.26.6 | StatusDate | Dit is de datum waarop het doel behaald moet zijn. |
 
 #### <a name="DesiredHealthcareResultCondition"></a> DesiredHealthcareResult and DesiredHealthCondition

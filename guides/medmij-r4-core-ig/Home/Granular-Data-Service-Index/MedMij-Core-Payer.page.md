@@ -37,6 +37,7 @@ Note that the StartDateTime (NL-CM:1.1.13) and EndDateTime (NL-CM:1.1.14) concep
 The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
 | NL-CM:1.1.1 | Payer | Betaler |
 | NL-CM:1.1.2 | PayerPerson | Betaler |
 | NL-CM:1.1.5 | PayerName | Naam betaler |
@@ -59,6 +60,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
 | NL-CM:1.1.1 | Payer | Dit is de persoon of verzekeraar die de rekening betaalt. |
 
 ## Technical specification
