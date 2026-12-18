@@ -43,8 +43,8 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 | NL-CM:15.1.2 | ContactType | Type contact |
 | NL-CM:15.1.7 | ContactWith | Contact met <br/> Zorgverlener |
 | NL-CM:15.1.8 | Location | Locatie |
-| NL-CM:15.1.3 | StartDateTime | Begindatum |
-| NL-CM:15.1.4 | EndDateTime | Einddatum |
+| NL-CM:15.1.3 | StartDateTime | Begindatum <br/> Begindatum en -tijd |
+| NL-CM:15.1.4 | EndDateTime | Einddatum <br/> Einddatum en -tijd |
 | NL-CM:15.1.13 | ContactReason | Reden contact |
 | NL-CM:15.1.6 | Problem | Reden contact |
 | NL-CM:15.1.11 | Procedure | Reden contact |
