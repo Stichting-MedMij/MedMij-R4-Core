@@ -33,6 +33,26 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: En
 
 Note that the StartDateTime (NL-CM:15.1.3) and EndDateTime (NL-CM:15.1.4) concepts are together considered the _medically relevant period_ of the Encounter CIM.
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| NL-CM:15.1.1 | Encounter | Contact |
+| NL-CM:15.1.2 | ContactType | Type contact |
+| NL-CM:15.1.7 | ContactWith | Contact met <br/> Zorgverlener |
+| NL-CM:15.1.8 | Location | Locatie |
+| NL-CM:15.1.3 | StartDateTime | Begindatum |
+| NL-CM:15.1.4 | EndDateTime | Einddatum |
+| NL-CM:15.1.13 | ContactReason | Reden contact |
+| NL-CM:15.1.6 | Problem | Reden contact |
+| NL-CM:15.1.11 | Procedure | Reden contact |
+| NL-CM:15.1.12 | DeviatingResult | Reden contact |
+| NL-CM:15.1.17 | CommentContactReason | Toelichting reden contact <br/> Uitleg reden contact |
+| NL-CM:15.1.14 | Origin | Herkomst |
+| NL-CM:15.1.16 | Destination | Bestemming |
+| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
+
 ## Technical specification
 | | |
 | --- | --- |
@@ -47,7 +67,7 @@ The FHIR profile is included below.
 
 {{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter}}
 
-### Specific technical specifications
+### <a name="SpecificTechnicalSpecifications"></a> Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts
 Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: Base Logical Model, anchor: MedMijCoreLmBase}} listed above, are mapped as follows to the Encounter resource:
 
@@ -58,5 +78,5 @@ Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: B
 | medmij-core-dataelement-117 | HealthcareProvider | `.serviceProvider` |
 | medmij-core-dataelement-123 | CareType | `.meta.tag` |
 
-#### ContactType
+#### <a name="ContactType"></a> ContactType
 The zib Encounter contains the ContactType concept (NL-CM:15.1.2), for which the NullFlavor _OTH_ is a possible value. Usually, zib concepts of data type CD are mapped on FHIR elements of data type CodeableConcept, in which case the more specific description corresponding to the _OTH_ code can be exchanged via `.text`. However, the ContactType concept is mapped on `Encounter.class`, which has data type Coding. Therefore, it is expected that the specific ContactType descriptions corresponding to the _OTH_ code are exchanged via `Encounter.type(.text)`.

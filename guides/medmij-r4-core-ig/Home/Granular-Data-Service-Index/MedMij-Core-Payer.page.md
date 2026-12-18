@@ -32,6 +32,35 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: Pa
 
 Note that the StartDateTime (NL-CM:1.1.13) and EndDateTime (NL-CM:1.1.14) concepts are together considered the _medically relevant period_ of the Payer CIM (only in case the CIM represents an InsuranceCompany).
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| NL-CM:1.1.1 | Payer | Betaler |
+| NL-CM:1.1.2 | PayerPerson | Betaler |
+| NL-CM:1.1.5 | PayerName | Naam betaler |
+| NL-CM:1.1.4 | BankInformation | Bankgegevens |
+| NL-CM:1.1.9 | BankName | Naam bank |
+| NL-CM:1.1.10 | BankCode | Code bank |
+| NL-CM:1.1.11 | AccountNumber | Rekeningnummer |
+| NL-CM:1.1.3 | InsuranceCompany | Verzekeraar |
+| NL-CM:1.1.8 | Insurance | Verzekering |
+| NL-CM:1.1.13 | StartDateTime | Begindatum |
+| NL-CM:1.1.14 | EndDateTime | Einddatum |
+| NL-CM:1.1.15 | InsuranceType | Soort verzekering |
+| NL-CM:1.1.7 | IdentificationNumber | Identificatienummer |
+| NL-CM:1.1.16 | OrganizationName | Naam verzekeraar |
+| NL-CM:1.1.6 | InsurantNumber | Nummer verzekerde |
+| NL-CM:1.1.17 | AddressInformation | Adres betaler |
+| NL-CM:1.1.12 | ContactInformation | Contactgegevens betaler |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| NL-CM:1.1.1 | Payer | Dit is de persoon of verzekeraar die de rekening betaalt. |
+
 ## Technical specification
 | | |
 | --- | --- |
@@ -50,7 +79,7 @@ The FHIR profiles are included below.
 
 {{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer-Organization}}
 
-### Specific technical specifications
+### <a name="SpecificTechnicalSpecifications"></a> Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts
 Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: Base Logical Model, anchor: MedMijCoreLmBase}} listed above, are mapped as follows to the Coverage resource:
 

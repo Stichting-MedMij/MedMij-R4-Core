@@ -25,9 +25,26 @@ The Logical Model is included below.
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-lm-ASAScore}}
 
 ### <a name="SpecificDisplayGuidance"></a> Specific display guidance
-The following table lists patient-friendly terms (in Dutch) that can be used for displaying the value of the ASAScoreValue concept (medmij-core-dataelement-3).
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
-| Code | Display | Patient-friendly term |
+| Concept id | Logical element | Patient-friendly term |
+| medmij-core-dataelement-1 | ASAScore | Score gezondheid (ASA) |
+| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
+| medmij-core-dataelement-3 | ASAScoreValue | Score gezondheid (ASA) |
+| medmij-core-dataelement-4 | Performer | Zorgverlener |
+| medmij-core-dataelement-5 | Comment | Toelichting <br/> Uitleg |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| medmij-core-dataelement-1 | ASAScore | De ASA-classificatie is het classificatiesysteem van de American Society of Anesthesiologists voor fysieke status (algehele medische toestand). |
+
+The following table lists patient-friendly explanations (in Dutch) that can be used next to the value of the ASAScoreValue concept (medmij-core-dataelement-3).
+
+| Code | Display | Patient-friendly explanation |
 | --- | --- | --- |
 | 413495001 | ASA-score 1 | Gezond |
 | 413496000 | ASA-score 2 | Lichte ziekte, zonder beperkingen in het dagelijks leven |
