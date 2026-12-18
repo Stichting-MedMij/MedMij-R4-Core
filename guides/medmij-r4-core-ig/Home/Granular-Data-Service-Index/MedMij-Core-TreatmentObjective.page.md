@@ -32,9 +32,36 @@ The functional model can be found on [ART-DECOR](https://decor.nictiz.nl/pub/zib
 
 The corresponding mappings to FHIR of these concepts are provided {{pagelink: TreatmentObjective, text: below, anchor: BaseLogicalModelConceptsMapping}}.
 
+Note that the EffectiveDateTime concept (medmij-core-dataelement-119) is considered the _medically relevant time_ of the TreatmentObjective CIM.
+
 ### <a name="SpecificDisplayGuidance"></a> Specific display guidance
-- The DesiredHealthcareResult (NL-CM:13.5.5) and DesiredHealthCondition (NL-CM:13.5.3) concepts can both be shown in the same column in the TreatmentObjective overview within the PHR, as only one of these can be populated. In both cases, the FHIR element `Goal.description.text` contains the relevant value. Note that in the latter case, this element should contain the content of (at least) the StatusName (NL-CM:4.26.2) and StatusValue (NL-CM:4.26.3) concepts.
-- In the functional model defined above there is no concept for conveying the priority of a treatment objective (and it was deemed unnecessary to introduce a new CIM based on the zib for only this concept). However, if the priority is present in the source system, the `Goal.priority` MAY be populated accordingly, and a PHR MAY choose to display it.
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| NL-CM:13.5.1 | TreatmentObjective | Zorgplan |
+| NL-CM:13.5.5 | DesiredHealthcareResult | Doel behandeling |
+| NL-CM:13.5.3 | DesiredHealthCondition | Doel behandeling |
+| NL-CM:4.26.6 | StatusDate | Einddatum |
+| NL-CM:4.26.4 | Comment | Toelichting <br/> Uitleg |
+| NL-CM:4.26.5 | MedicalDevice | Hulpmiddel |
+| NL-CM:13.5.4 | Problem | Reden doel |
+| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| NL-CM:4.26.6 | StatusDate | Dit is de datum waarop het doel behaald moet zijn. |
+
+#### <a name="DesiredHealthcareResultCondition"></a> DesiredHealthcareResult and DesiredHealthCondition
+The DesiredHealthcareResult (NL-CM:13.5.5) and DesiredHealthCondition (NL-CM:13.5.3) concepts can both be shown in the same column in the TreatmentObjective overview within the PHR, as only one of these can be populated. In both cases, the FHIR element `Goal.description.text` contains the relevant value. Note that in the latter case, this element should contain the content of (at least) the StatusName (NL-CM:4.26.2) and StatusValue (NL-CM:4.26.3) concepts.
+
+#### <a name="Priority"></a> Priority
+In the functional model defined above there is no concept for conveying the priority of a treatment objective (and it was deemed unnecessary to introduce a new CIM based on the zib for only this concept). However, if the priority is present in the source system, the `Goal.priority` MAY be populated accordingly, and a PHR MAY choose to display it.
 
 ## Technical specification
 | | |
@@ -54,7 +81,7 @@ The FHIR profiles are included below.
 
 {{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
 
-### Specific technical specifications
+### <a name="SpecificTechnicalSpecifications"></a> Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts
 Note that the relevant concepts from the {{pagelink: LogicalModelsIndex, text: Base Logical Model, anchor: MedMijCoreLmBase}} listed above, are mapped as follows to the Goal resource:
 
