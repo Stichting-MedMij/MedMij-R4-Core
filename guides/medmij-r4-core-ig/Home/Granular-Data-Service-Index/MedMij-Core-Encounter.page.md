@@ -52,7 +52,6 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 | NL-CM:15.1.17 | CommentContactReason | Toelichting reden contact <br/> Uitleg reden contact |
 | NL-CM:15.1.14 | Origin | Herkomst |
 | NL-CM:15.1.16 | Destination | Bestemming |
-| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
 
 ## Technical specification
 | | |

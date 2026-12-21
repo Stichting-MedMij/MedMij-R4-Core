@@ -47,8 +47,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 | NL-CM:4.26.4 | Comment | Toelichting <br/> Uitleg |
 | NL-CM:4.26.5 | MedicalDevice | Hulpmiddel |
 | NL-CM:13.5.4 | Problem | Reden doel |
-| medmij-core-dataelement-117 | HealthcareProvider | Zorgorganisatie |
-| medmij-core-dataelement-119 | EffectiveDateTime | Datum <br/> Datum en tijd |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
