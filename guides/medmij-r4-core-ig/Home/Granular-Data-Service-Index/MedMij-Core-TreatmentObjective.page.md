@@ -40,13 +40,10 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 
 | Concept id | Logical element | Patient-friendly term |
 | --- | --- | --- |
-| NL-CM:13.5.1 | TreatmentObjective | Zorgplan |
+| NL-CM:13.5.1 | TreatmentObjective | Behandeldoel |
 | NL-CM:13.5.5 | DesiredHealthcareResult | Doel behandeling |
 | NL-CM:13.5.3 | DesiredHealthCondition | Doel behandeling |
 | NL-CM:4.26.6 | StatusDate | Einddatum |
-| NL-CM:4.26.4 | Comment | Toelichting <br/> Uitleg |
-| NL-CM:4.26.5 | MedicalDevice | Hulpmiddel |
-| NL-CM:13.5.4 | Problem | Reden doel |
 | medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
@@ -54,7 +51,7 @@ The following table lists patient-friendly explanations (in Dutch) that can be u
 
 | Concept id | Logical element | Patient-friendly explanation |
 | --- | --- | --- |
-| NL-CM:4.26.6 | StatusDate | Dit is de datum waarop het doel behaald moet zijn. |
+| NL-CM:4.26.6 | StatusDate | Dit is de datum waarop het behandeldoel behaald moet zijn. |
 
 #### <a name="DesiredHealthcareResultCondition"></a> DesiredHealthcareResult and DesiredHealthCondition
 The DesiredHealthcareResult (NL-CM:13.5.5) and DesiredHealthCondition (NL-CM:13.5.3) concepts can both be shown in the same column in the TreatmentObjective overview within the PHR, as only one of these can be populated. In both cases, the FHIR element `Goal.description.text` contains the relevant value. Note that in the latter case, this element should contain the content of (at least) the StatusName (NL-CM:4.26.2) and StatusValue (NL-CM:4.26.3) concepts.

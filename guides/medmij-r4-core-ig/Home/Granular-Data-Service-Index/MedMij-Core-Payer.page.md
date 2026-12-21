@@ -41,27 +41,20 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 | NL-CM:1.1.1 | Payer | Betaler |
 | NL-CM:1.1.2 | PayerPerson | Betaler |
 | NL-CM:1.1.5 | PayerName | Naam betaler |
-| NL-CM:1.1.4 | BankInformation | Bankgegevens |
 | NL-CM:1.1.9 | BankName | Naam bank |
 | NL-CM:1.1.10 | BankCode | Code bank |
-| NL-CM:1.1.11 | AccountNumber | Rekeningnummer |
-| NL-CM:1.1.3 | InsuranceCompany | Verzekeraar |
-| NL-CM:1.1.8 | Insurance | Verzekering |
-| NL-CM:1.1.13 | StartDateTime | Begindatum |
-| NL-CM:1.1.14 | EndDateTime | Einddatum |
+| NL-CM:1.1.13 | StartDateTime | Begindatum en -tijd |
+| NL-CM:1.1.14 | EndDateTime | Einddatum en -tijd |
 | NL-CM:1.1.15 | InsuranceType | Soort verzekering |
-| NL-CM:1.1.7 | IdentificationNumber | Identificatienummer |
 | NL-CM:1.1.16 | OrganizationName | Naam verzekeraar |
 | NL-CM:1.1.6 | InsurantNumber | Nummer verzekerde |
-| NL-CM:1.1.17 | AddressInformation | Adres betaler |
-| NL-CM:1.1.12 | ContactInformation | Contactgegevens betaler |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
 The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
 
 | Concept id | Logical element | Patient-friendly explanation |
 | --- | --- | --- |
-| NL-CM:1.1.1 | Payer | Dit is de persoon of verzekeraar die de rekening betaalt. |
+| NL-CM:1.1.1 | Payer | Dit is de persoon, organisatie of verzekeraar die de rekening betaalt. |
 
 ## Technical specification
 | | |

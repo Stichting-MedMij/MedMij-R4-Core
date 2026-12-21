@@ -30,9 +30,9 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 
 | Concept id | Logical element | Patient-friendly term |
 | --- | --- | --- |
-| medmij-core-dataelement-1 | ASAScore | Score gezondheid (ASA) |
+| medmij-core-dataelement-1 | ASAScore | ASA-score |
 | medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
-| medmij-core-dataelement-3 | ASAScoreValue | Score gezondheid (ASA) |
+| medmij-core-dataelement-3 | ASAScoreValue | ASA-score |
 | medmij-core-dataelement-4 | Performer | Zorgverlener |
 
 #### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
