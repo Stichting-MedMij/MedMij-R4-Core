@@ -7,11 +7,11 @@ topic: Payer
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000110 |
+| **Id** | 86 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Payer (zib2020/R4) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Betaler (zib2020/R4) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-PAR-zib2020/R4-rc.3 (PHR) <br/> MMC-PAB-zib2020/R4-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-PAR-zib2020/R4-1.0.0 (PHR) <br/> MMC-PAB-zib2020/R4-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
@@ -42,11 +42,11 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: Pa
 
 The FHIR profiles are included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer.PayerPerson}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer.PayerPerson}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer.InsuranceCompany}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer.InsuranceCompany}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer-Organization}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Payer-Organization}}
 
 ### Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts

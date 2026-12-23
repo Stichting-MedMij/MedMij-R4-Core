@@ -19,7 +19,7 @@ Description: "Classification of physical condition according to the American Soc
     * ^slicing.discriminator.type = #value
     * ^slicing.discriminator.path = "$this"
     * ^slicing.rules = #open
-  * tag contains 
+  * tag contains
       careType 0..*
   * tag[careType] from http://decor.nictiz.nl/fhir/ValueSet/2.16.840.1.113883.2.4.3.11.60.40.2.17.2.4--20200901000000 (required)
     * ^short = "CareType"
@@ -62,10 +62,10 @@ Description: "Classification of physical condition according to the American Soc
     * ^definition = "Comment on the ASA score, including comments on for example the circumstances and/or disruptive factors that may influence the result."
     * ^alias = "Toelichting"
 
-Mapping: MedMijCoreASAScoreMedMijCore-130
+Mapping: MedMijCoreASAScoreMedMijCore-140
 Source: MedMijCoreASAScore
-Id: medmij-core-dataset-130-20261005
-Title: "Dataset MedMij R4 Core 1.3.0 20261005"
+Id: medmij-core-dataset-140-2026xxyy
+Title: "Dataset MedMij R4 Core 1.4.0 2026xxyy"
 * -> "medmij-core-dataelement-1" "ASAScore"
 * meta
   * tag[careType] -> "medmij-core-dataelement-123" "CareType"

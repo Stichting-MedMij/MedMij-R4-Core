@@ -1,5 +1,12 @@
 # {{page-title}}
 
+## 1.4.0
+
+| Component                   | Description  | Ticket    |
+| --------------------------- | ------------ | --------- |
+| FHIR artifacts              | For each FHIR profile, (links to) the corresponding examples have been added in the IG. | [MC-42](https://medmij.atlassian.net/browse/MC-42) |
+| Granular data service index | The following granular data services have been updated: <br/> <ul> <li> Retrieve MedMij Core - ASA score, version 1.0.0 <ul> <li> The data service id has been updated to 83. <li> Specific display guidance with respect to the ASAScoreValue concept (medmij-core-dataelement-3) has been added. </ul> <li> Retrieve MedMij Core - Encounter (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 84. <li> Specific technical specifications with respect to the ContactType concept (NL-CM:15.1.2) (based on the [display guideline of Dental Care](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Functional-Design/Display-guideline?version=1.0.0-rc.2)) has been added. </ul> <li> Retrieve MedMij Core - Patient (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 85. </ul> <li> Retrieve MedMij Core - Payer (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 86. </ul> <li> Retrieve MedMij Core - Treatment objective (zib2020/R4), version 1.0.0 <ul> <li> The data service id has been updated to 87. <li> Specific display guidance with respect to the DesiredHealthcareResult (NL-CM:13.5.5) and DesiredHealthCondition (NL-CM:13.5.3) concepts (based on the [display guideline of Dental Care](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Functional-Design/Display-guideline?version=1.0.0-rc.2)) has been added. <li> Specific display guidance with respect to the priority (based on the [display guideline of Dental Care](https://simplifier.net/guide/medmij-r4-dentalcare-ig/Home/Functional-Design/Display-guideline?version=1.0.0-rc.2)) has been added. </ul> | [MC-25](https://medmij.atlassian.net/browse/MC-25), [MC-32](https://medmij.atlassian.net/browse/MC-32), [MC-43](https://medmij.atlassian.net/browse/MC-43) |
+
 ## 1.3.0
 
 | Component                   | Description  | Ticket    |

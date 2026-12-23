@@ -7,11 +7,11 @@ topic: TreatmentObjective
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000103 |
+| **Id** | 87 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Treatment objective (zib2020/R4) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Behandeldoel (zib2020/R4) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-TOR-zib2020/R4-rc.3 (PHR) <br/> MMC-TOB-zib2020/R4-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-TOR-zib2020/R4-1.0.0 (PHR) <br/> MMC-TOB-zib2020/R4-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Dental Care](https://simplifier.net/medmij-r4-dental-care/) |
 
 ## Functional model
@@ -32,6 +32,10 @@ The functional model can be found on [ART-DECOR](https://decor.nictiz.nl/pub/zib
 
 The corresponding mappings to FHIR of these concepts are provided {{pagelink: TreatmentObjective, text: below, anchor: BaseLogicalModelConceptsMapping}}.
 
+### <a name="SpecificDisplayGuidance"></a> Specific display guidance
+- The DesiredHealthcareResult (NL-CM:13.5.5) and DesiredHealthCondition (NL-CM:13.5.3) concepts can both be shown in the same column in the TreatmentObjective overview within the PHR, as only one of these can be populated. In both cases, the FHIR element `Goal.description.text` contains the relevant value. Note that in the latter case, this element should contain the content of (at least) the StatusName (NL-CM:4.26.2) and StatusValue (NL-CM:4.26.3) concepts.
+- In the functional model defined above there is no concept for conveying the priority of a treatment objective (and it was deemed unnecessary to introduce a new CIM based on the zib for only this concept). However, if the priority is present in the source system, the `Goal.priority` MAY be populated accordingly, and a PHR MAY choose to display it.
+
 ## Technical specification
 | | |
 | --- | --- |
@@ -44,11 +48,11 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: Tr
 
 The FHIR profiles are included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
 
 ### Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts

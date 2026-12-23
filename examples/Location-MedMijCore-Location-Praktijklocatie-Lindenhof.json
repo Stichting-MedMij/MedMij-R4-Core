@@ -1,0 +1,92 @@
+{
+  "resourceType": "Location",
+  "id": "MedMijCore-Location-Praktijklocatie-Lindenhof",
+  "meta": {
+    "tag": [
+      {
+        "code": "1200",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsen"
+      }
+    ],
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/nl-core-HealthcareProvider"
+    ]
+  },
+  "address": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/ext-AddressInformation.AddressType",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "code": "WP",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-AddressUse",
+              "display": "work place"
+            }
+          ]
+        }
+      }
+    ],
+    "line": [
+      "Heideweg 3"
+    ],
+    "_line": [
+      {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName",
+            "valueString": "Heideweg"
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber",
+            "valueString": "3"
+          }
+        ]
+      }
+    ],
+    "use": "work",
+    "city": "Leiderdorp",
+    "postalCode": "9992 XX",
+    "country": "Nederland",
+    "_country": {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/ext-CodeSpecification",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "NL",
+                "system": "urn:iso:std:iso:3166",
+                "display": "Netherlands"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Locatie: Praktijklocatie Lindenhof<br/>Telefoon: 0881234567<br/>Adres: Heideweg 3, 9992 XX Leiderdorp<br/>Beherende organisatie: Mondzorgcentrum Lindenhof</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "775c8df3-dab4-4059-a7b4-ae4ad9ae99e6"
+    }
+  ],
+  "name": "Praktijklocatie Lindenhof",
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "0881234567",
+      "use": "work"
+    }
+  ],
+  "managingOrganization": {
+    "reference": "Organization/MedMijCore-Organization-Mondzorgcentrum-Lindenhof",
+    "display": "Mondzorgcentrum Lindenhof",
+    "type": "Organization"
+  }
+}
