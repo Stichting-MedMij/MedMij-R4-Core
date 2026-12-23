@@ -48,11 +48,11 @@ The corresponding mappings to FHIR of these concepts are provided {{pagelink: Tr
 
 The FHIR profiles are included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
 
 ### Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts
