@@ -53,6 +53,8 @@ The following table lists patient-friendly explanations (in Dutch) that can be u
 | 413499007 | ASA-score 5 | Stervend, overlijden binnen 24 uur zonder operatie |
 | 413500003 | ASA-score 6 | Hersendood, organen worden gedoneerd |
 
+Alternatively, the (Dutch) synonyms in the {{pagelink: TerminologyIndex, text: ASAScore ValueSet, anchor: ValueSetASAScore}} can be used.
+
 ## Technical specification
 | | |
 | --- | --- |
