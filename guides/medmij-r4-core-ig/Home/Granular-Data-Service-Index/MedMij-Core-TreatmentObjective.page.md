@@ -71,11 +71,11 @@ In the functional model defined above there is no concept for conveying the prio
 
 The FHIR profiles are included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-TreatmentObjective}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice}}
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice.Product}}
 
 ### <a name="SpecificTechnicalSpecifications"></a> Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts

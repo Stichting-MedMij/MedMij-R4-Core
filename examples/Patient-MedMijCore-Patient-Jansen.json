@@ -1,0 +1,257 @@
+{
+  "resourceType": "Patient",
+  "id": "MedMijCore-Patient-Jansen",
+  "meta": {
+    "tag": [
+      {
+        "code": "1200",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsen"
+      }
+    ],
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient"
+    ]
+  },
+  "identifier": [
+    {
+      "system": "http://fhir.nl/fhir/NamingSystem/bsn",
+      "_value": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/data-absent-reason",
+            "valueCode": "masked"
+          }
+        ]
+      }
+    },
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "bb41e5f9-c87b-43ed-91e2-7b74671fb47f"
+    }
+  ],
+  "name": [
+    {
+      "use": "official",
+      "extension": [
+        {
+          "url": "http://hl7.org/fhir/StructureDefinition/humanname-assembly-order",
+          "valueCode": "NL4"
+        }
+      ],
+      "given": [
+        "Anita"
+      ],
+      "_given": [
+        {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier",
+              "valueCode": "BR"
+            }
+          ]
+        }
+      ],
+      "text": "drs. Anita Jansen-van Dijk",
+      "family": "Jansen-van Dijk",
+      "_family": {
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/humanname-own-name",
+            "valueString": "Jansen"
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/humanname-partner-prefix",
+            "valueString": "van"
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/humanname-partner-name",
+            "valueString": "Dijk"
+          }
+        ]
+      },
+      "prefix": [
+        "drs."
+      ]
+    },
+    {
+      "use": "usual",
+      "given": [
+        "Anita"
+      ]
+    }
+  ],
+  "telecom": [
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/ext-Comment",
+          "valueString": "Bereikbaar na 16.00 uur"
+        }
+      ],
+      "system": "phone",
+      "_system": {
+        "extension": [
+          {
+            "url": "http://nictiz.nl/fhir/StructureDefinition/ext-CodeSpecification",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "MC",
+                  "system": "http://terminology.hl7.org/CodeSystem/v3-AddressUse",
+                  "display": "mobile contact"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "value": "+31612345678",
+      "use": "home"
+    },
+    {
+      "system": "email",
+      "value": "anitajansen@icloud.com",
+      "use": "home"
+    }
+  ],
+  "address": [
+    {
+      "extension": [
+        {
+          "url": "http://nictiz.nl/fhir/StructureDefinition/ext-AddressInformation.AddressType",
+          "valueCodeableConcept": {
+            "coding": [
+              {
+                "code": "HP",
+                "system": "http://terminology.hl7.org/CodeSystem/v3-AddressUse",
+                "display": "primary home"
+              }
+            ]
+          }
+        }
+      ],
+      "line": [
+        "t/o Achillesstraat 12"
+      ],
+      "_line": [
+        {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-streetName",
+              "valueString": "Achillesstraat"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-houseNumber",
+              "valueString": "12"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-additionalLocator",
+              "valueString": "to"
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/iso21090-ADXP-unitID",
+              "valueString": "2 hoog achter"
+            }
+          ]
+        }
+      ],
+      "use": "home",
+      "type": "both",
+      "city": "Weesp",
+      "district": "Amsterdam",
+      "postalCode": "1234 AA",
+      "country": "Nederland",
+      "_country": {
+        "extension": [
+          {
+            "url": "http://nictiz.nl/fhir/StructureDefinition/ext-CodeSpecification",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "code": "NL",
+                  "system": "urn:iso:std:iso:3166",
+                  "display": "Netherlands"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "contact": [
+    {
+      "name": {
+        "use": "official",
+        "given": [
+          "J.",
+          "M."
+        ],
+        "_given": [
+          {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier",
+                "valueCode": "IN"
+              }
+            ]
+          },
+          {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/iso21090-EN-qualifier",
+                "valueCode": "IN"
+              }
+            ]
+          }
+        ],
+        "text": "J.M. Curator",
+        "family": "Curator",
+        "_family": {
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/humanname-own-name",
+              "valueString": "Curator"
+            }
+          ]
+        }
+      },
+      "relationship": [
+        {
+          "coding": [
+            {
+              "code": "24",
+              "system": "urn:oid:2.16.840.1.113883.2.4.3.11.22.472",
+              "display": "Wettelijke vertegenwoordiger"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Patiënt: Anita Jansen-van Dijk<br/>Geboortedatum: 2010-03-15<br/>Geslacht: Vrouw<br/>Adres: Achillesstraat 12, 1234 AA Amsterdam, Nederland<br/>Telefoon: +31612345678<br/>E-mail: anitajansen@icloud.com</div>"
+  },
+  "gender": "female",
+  "_gender": {
+    "extension": [
+      {
+        "url": "http://nictiz.nl/fhir/StructureDefinition/ext-CodeSpecification",
+        "valueCodeableConcept": {
+          "coding": [
+            {
+              "code": "F",
+              "system": "http://terminology.hl7.org/CodeSystem/v3-AdministrativeGender",
+              "display": "Vrouw"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "birthDate": "2010-03-15",
+  "deceasedBoolean": false,
+  "multipleBirthBoolean": false
+}

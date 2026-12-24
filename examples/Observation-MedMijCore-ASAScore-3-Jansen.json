@@ -1,0 +1,51 @@
+{
+  "resourceType": "Observation",
+  "id": "MedMijCore-ASAScore-3-Jansen",
+  "meta": {
+    "tag": [
+      {
+        "code": "1200",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsen"
+      }
+    ],
+    "profile": [
+      "http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore"
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "code": "413347006",
+        "system": "http://snomed.info/sct",
+        "display": "bevinding betreffende lichamelijke toestand volgens classificatie van American Society of Anesthesiologists"
+      }
+    ]
+  },
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Observatie: ASA-score<br/>Patiënt: Anita Jansen-van Dijk<br/>Datum/Tijd: 2015-01-01<br/>Score: ASA-score 1</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://mondzorgcentrum-lindenhof.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "ce68e627-ef88-411d-9401-d7f6fd751c34"
+    }
+  ],
+  "status": "final",
+  "subject": {
+    "reference": "Patient/MedMijCore-Patient-Jansen",
+    "display": "Anita Jansen-van Dijk",
+    "type": "Patient"
+  },
+  "effectiveDateTime": "2015-01-01",
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "code": "413495001",
+        "system": "http://snomed.info/sct",
+        "display": "ASA-score 1"
+      }
+    ]
+  }
+}

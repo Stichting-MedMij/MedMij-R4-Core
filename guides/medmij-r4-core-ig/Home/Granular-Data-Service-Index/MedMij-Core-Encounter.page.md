@@ -62,7 +62,7 @@ The following table lists patient-friendly terms (in Dutch) that can be used as 
 
 The FHIR profile is included below.
 
-{{page:resource-view-tree-zib-no-examples, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter}}
+{{page:resource-view-tree-zib, canonical:http://nictiz.nl/fhir/StructureDefinition/nl-core-Encounter}}
 
 ### <a name="SpecificTechnicalSpecifications"></a> Specific technical specifications
 #### <a name="BaseLogicalModelConceptsMapping"></a> Base Logical Model concepts

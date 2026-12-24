@@ -1,0 +1,88 @@
+{
+  "resourceType": "DeviceUseStatement",
+  "id": "MedMijCore-MedicalDevice-Jansen",
+  "meta": {
+    "tag": [
+      {
+        "code": "1300",
+        "system": "urn:oid:2.16.840.1.113883.2.4.6.7",
+        "display": "Tandartsspecialisten dentomaxillaire orthopaedie"
+      }
+    ],
+    "profile": [
+      "http://nictiz.nl/fhir/StructureDefinition/nl-core-MedicalDevice"
+    ]
+  },
+  "extension": [
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/ext-MedicalDevice.HealthProfessional",
+      "valueReference": {
+        "reference": "PractitionerRole/MedMijCore-PractitionerRole-Dijkstra",
+        "display": "B. Dijkstra, Orthodontist",
+        "type": "PractitionerRole"
+      }
+    },
+    {
+      "url": "http://nictiz.nl/fhir/StructureDefinition/ext-MedicalDevice.Location",
+      "valueReference": {
+        "reference": "Location/MedMijCore-Location-Orthodontiepraktijk-Dijkstra",
+        "display": "Orthodontiepraktijk Dijkstra",
+        "type": "Location"
+      }
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/resource-pertainsToGoal",
+      "valueReference": {
+        "reference": "Goal/MedMijCore-TreatmentObjective-4-Jansen",
+        "display": "Behandeldoel: Gewenste gezondheidstoestand: kan kauwen, specifiek doel: geen probleem met kauwen",
+        "type": "Goal"
+      }
+    }
+  ],
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Medisch hulpmiddel: Vaste multibracket-beugel bovenboog<br/>Patiënt: Anita Jansen-van Dijk<br/>Status: Actief<br/>Begindatum: 2024-02-01<br/>Einddatum: 2025-08-01<br/>Anatomische locatie: Bovenste tandboog<br/>Indicatie: Malocclusie met scheefstand van de snijtand linksboven<br/>Zorgverlener: B. Dijkstra, Orthodontist<br/>Locatie: Orthodontiepraktijk Dijkstra</div>"
+  },
+  "identifier": [
+    {
+      "system": "https://orthodontiepraktijk-dijkstra.nl/fhir/NamingSystem/resource-business-identifier",
+      "value": "5912d4cf-3d7e-4d8c-8b01-b787c42c98db"
+    }
+  ],
+  "status": "active",
+  "subject": {
+    "reference": "Patient/MedMijCore-Patient-Jansen",
+    "display": "Anita Jansen-van Dijk",
+    "type": "Patient"
+  },
+  "timingPeriod": {
+    "start": "2024-02-01",
+    "end": "2025-08-01"
+  },
+  "device": {
+    "reference": "Device/MedMijCore-MedicalDevice-Product-Jansen",
+    "display": "Vaste multibracket-beugel bovenboog",
+    "type": "Device"
+  },
+  "reasonReference": [
+    {
+      "reference": "Condition/MedMijCore-Problem-2-Jansen",
+      "display": "Malocclusie met scheefstand van de snijtand linksboven",
+      "type": "Condition"
+    }
+  ],
+  "bodySite": {
+    "coding": [
+      {
+        "code": "39481002",
+        "system": "http://snomed.info/sct",
+        "display": "bovenste tandboog"
+      }
+    ]
+  },
+  "note": [
+    {
+      "text": "Vaste multibracket-beugel in de bovenboog geplaatst na paro-stabilisatie en extractie; controle elke zes weken."
+    }
+  ]
+}

@@ -65,4 +65,4 @@ The following table lists patient-friendly explanations (in Dutch) that can be u
 
 The FHIR profile is included below.
 
-{{page:resource-view-tree-no-examples, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore}}
+{{page:resource-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-ASAScore}}
