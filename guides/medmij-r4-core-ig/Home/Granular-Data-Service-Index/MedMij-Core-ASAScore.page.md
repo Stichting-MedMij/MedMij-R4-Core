@@ -25,9 +25,26 @@ The Logical Model is included below.
 {{page:resource-lm-view-tree, canonical:http://medmij.nl/fhir/StructureDefinition/medmij-core-lm-ASAScore}}
 
 ### <a name="SpecificDisplayGuidance"></a> Specific display guidance
-The following table lists patient-friendly terms (in Dutch) that can be used for displaying the value of the ASAScoreValue concept (medmij-core-dataelement-3).
+#### <a name="PatientFriendlyTerms"></a> Patient-friendly terms
+The following table lists patient-friendly terms (in Dutch) that can be used as labels for the concepts in the functional model.
 
-| Code | Display | Patient-friendly term |
+| Concept id | Logical element | Patient-friendly term |
+| --- | --- | --- |
+| medmij-core-dataelement-1 | ASAScore | ASA-score |
+| medmij-core-dataelement-119 | EffectiveDateTime | Datum en tijd |
+| medmij-core-dataelement-3 | ASAScoreValue | ASA-score |
+| medmij-core-dataelement-4 | Performer | Zorgverlener |
+
+#### <a name="PatientFriendlyExplanations"></a> Patient-friendly explanations
+The following table lists patient-friendly explanations (in Dutch) that can be used to give more guidance on the meaning of the concepts in the functional model.
+
+| Concept id | Logical element | Patient-friendly explanation |
+| --- | --- | --- |
+| medmij-core-dataelement-1 | ASAScore | De ASA-classificatie is het classificatiesysteem van de American Society of Anesthesiologists voor fysieke status (algehele medische toestand). |
+
+The following table lists patient-friendly explanations (in Dutch) that can be used next to the value of the ASAScoreValue concept (medmij-core-dataelement-3).
+
+| Code | Display | Patient-friendly explanation |
 | --- | --- | --- |
 | 413495001 | ASA-score 1 | Gezond |
 | 413496000 | ASA-score 2 | Lichte ziekte, zonder beperkingen in het dagelijks leven |
@@ -35,6 +52,8 @@ The following table lists patient-friendly terms (in Dutch) that can be used for
 | 413498004 | ASA-score 4 | Ernstige ziekte die het dagelijks leven sterk beperkt en steeds levensbedreigend is |
 | 413499007 | ASA-score 5 | Stervend, overlijden binnen 24 uur zonder operatie |
 | 413500003 | ASA-score 6 | Hersendood, organen worden gedoneerd |
+
+Alternatively, the (Dutch) synonyms in the {{pagelink: TerminologyIndex, text: ASAScore ValueSet, anchor: ValueSetASAScore}} can be used.
 
 ## Technical specification
 | | |
